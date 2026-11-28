@@ -1,0 +1,28 @@
+name: software-index
+# Whenever a file is added/changed/removed in downloads/, rebuild software.json (size, SHA-256, date) and commit it.
+on:
+  push:
+    branches: [main]
+    paths: ["downloads/**", "tools/software-index.mjs"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node tools/software-index.mjs
+      - name: Commit updated list
+        run: |
+          if [ -n "$(git status --porcelain software.json)" ]; then
+            git config user.name  "software-index[bot]"
+            git config user.email "actions@users.noreply.github.com"
+            git add software.json
+            git commit -m "Update software list [skip ci]"
+            git push
+          else
+            echo "software.json already up to date"
+          fi

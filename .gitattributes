@@ -1,0 +1,6 @@
+# software files are binary: never convert line endings or diff them
+downloads/** -text -diff
+*.exe -text -diff
+*.msi -text -diff
+*.apk -text -diff
+*.zip -text -diff

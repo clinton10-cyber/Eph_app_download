@@ -8,4 +8,18 @@ services:
       - path: /assets/*
         name: Cache-Control
         value: public, max-age=604800
+      # software files: always saved as a download, never sniffed or run in the browser
+      - path: /downloads/*
+        name: Content-Disposition
+        value: attachment
+      - path: /downloads/*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /downloads/*
+        name: Cache-Control
+        value: public, max-age=3600
+      # the list must always be fresh so new files appear straight away
+      - path: /software.json
+        name: Cache-Control
+        value: no-cache
     routes: []

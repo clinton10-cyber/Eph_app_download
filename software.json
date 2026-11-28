@@ -1,0 +1,8 @@
+{
+  "title": "All software",
+  "note": "Drop any file in /downloads and it is listed here automatically. Edit the fields below to give an item a nicer name, description, icon or version. Add \"hidden\": true to hide one.",
+  "sources": [
+    "clinton10-cyber/Everyday-game"
+  ],
+  "items": []
+}

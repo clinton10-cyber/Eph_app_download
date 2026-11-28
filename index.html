@@ -236,6 +236,7 @@ footer a:hover{color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
+<link rel="stylesheet" href="software.css?v=1"/>
 </head>
 <body data-theme="city">
 <div id="scene" aria-hidden="true"></div>
@@ -266,6 +267,7 @@ footer a:hover{color:var(--ink)}
   <div class="wrap">
     <a class="brand" href="#top"><img src="assets/logo-icon.svg?v=237" alt="Everyday in Lifex logo" width="36" height="36"/><div>Everyday in Lifex<small>Official downloads</small></div></a>
     <div class="navlinks">
+      <a class="pill hide-sm" href="#software">All software</a>
       <a class="pill hide-sm" href="#install">How to install</a>
       <a class="pill hide-sm" href="#faq">FAQ</a>
       <a class="pill" href="#download"><svg class="i"><use href="#i-down"/></svg>Download</a>
@@ -370,6 +372,17 @@ footer a:hover{color:var(--ink)}
       <a class="btn ghost" id="allReleases" href="https://github.com/clinton10-cyber/Everyday-game/releases" target="_blank" rel="noopener"><svg class="i"><use href="#i-git"/></svg>All releases</a>
     </div>
     <p id="apiErr" class="sub" style="text-align:center;margin:18px auto 0" hidden>Could not load the latest build automatically. Use <b>All releases</b> above to download.</p>
+  </section>
+
+  <section id="software" aria-labelledby="software-h">
+    <div class="reveal">
+      <div class="eyebrow">Library</div>
+      <h2 id="software-h">All software</h2>
+      <p class="sub">Every app and installer we host, in one place. Search it or filter by platform.</p>
+    </div>
+    <div id="software-app"></div>
+    <noscript><p class="sub">Turn JavaScript on to browse the software list.</p></noscript>
+    <p class="sub sw-note">Windows may show a SmartScreen warning for new or unsigned apps. Check that the file's SHA-256 matches before you run it.</p>
   </section>
 
   <section>
@@ -592,5 +605,6 @@ footer a:hover{color:var(--ink)}
   } else els.forEach(function(el){el.classList.add("in")});
 })();
 </script>
+<script src="software.js?v=1" defer></script>
 </body>
 </html>
