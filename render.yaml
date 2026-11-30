@@ -1,9 +1,7 @@
+
 services:
   - type: web
-    runtime: node
     name: eph-app-download
-    buildCommand: echo "node server, no build"
-    startCommand: node server.js
-    envVars:
-      - key: NODE_VERSION
-        value: "20"
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
