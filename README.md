@@ -1,10 +1,10 @@
 # Eph_app_download
 
-Download page for **Everyday in Lifex** (Android APK + Windows EXE). Static site, deployed on Render.
+Download page for **Everyday in Lifex** (Android APK + Windows EXE).
+
+The page asks this site for the latest build. Download buttons stay on this site. Nothing on the page links to a Git account.
 
 ## How the Windows download is picked
-
-The page reads the latest GitHub release of `clinton10-cyber/Everyday-game` and picks the right Windows build for the visitor:
 
 | Visitor | Build |
 |---|---|
@@ -20,5 +20,5 @@ Older releases that only have the single `Everyday-game-<v>-x64.exe` / `-Portabl
 
 Test links: `/?win=legacy&arch=ia32` (or `lite` / `standard`, `x64` / `ia32`) forces a build.
 
-Expected release file names (built by the Everyday-game `windows-release.yml` workflow):
+Expected release file names:
 `Everyday-game-<v>-{Win10-11|Lite|Legacy-Win7-8}[-Portable]-{x64|ia32}.exe`

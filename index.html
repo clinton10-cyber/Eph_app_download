@@ -14,7 +14,6 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png"/>
 <link rel="preload" href="assets/archivo-latin-wdth.woff2" as="font" type="font/woff2" crossorigin/>
 <link rel="preload" href="assets/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin/>
-<link rel="preconnect" href="https://api.github.com"/>
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="Everyday in Lifex"/>
 <meta property="og:locale" content="en_NG"/>
@@ -28,7 +27,7 @@
 <meta name="twitter:title" content="Download Everyday in Lifex: Free Open-World Game"/>
 <meta name="twitter:description" content="Free Lifex 3D life sim. Android APK and Windows EXE."/>
 <meta name="twitter:image" content="https://eph-app-download.onrender.com/assets/og-image.png"/>
-<script type="application/ld+json">[{"@context":"https://schema.org","@type":"VideoGame","name":"Everyday in Lifex","alternateName":["Everyday in Lifex","Lifex City"],"description":"A free 3D open-world life simulation set in Lifex, with jobs, businesses, banking, family, housing and city life.","url":"https://eph-app-download.onrender.com/","image":"https://eph-app-download.onrender.com/assets/og-image.png","genre":["Simulation","Open world","Life simulation"],"gamePlatform":["Android","Windows"],"applicationCategory":"GameApplication","operatingSystem":"Android, Windows","inLanguage":"en","author":{"@type":"Organization","name":"Clinton Tech","url":"https://github.com/clinton10-cyber"},"offers":{"@type":"Offer","price":"0","priceCurrency":"NGN","availability":"https://schema.org/InStock","url":"https://eph-app-download.onrender.com/#download"},"sameAs":["https://github.com/clinton10-cyber/Everyday-game","https://everyday-ph.onrender.com/"]},{"@context":"https://schema.org","@type":"WebSite","name":"Everyday in Lifex Downloads","url":"https://eph-app-download.onrender.com/","inLanguage":"en"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Everyday in Lifex really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can download, install and play Everyday in Lifex for free on Android and Windows."}},{"@type":"Question","name":"Why does my phone warn me about the APK?","acceptedAnswer":{"@type":"Answer","text":"Android shows a warning for any app installed outside the Play Store. The file is built automatically on GitHub from the game's source code, and you can compare it with the release page."}},{"@type":"Question","name":"What is the difference between the Windows Installer and Portable?","acceptedAnswer":{"@type":"Answer","text":"The installer adds the game to your Start menu and can be uninstalled normally. The portable file runs on its own from any folder, with nothing to install."}},{"@type":"Question","name":"What is the Debug APK?","acceptedAnswer":{"@type":"Answer","text":"A larger build meant for testing. Most people should use the normal APK."}},{"@type":"Question","name":"Will my progress be kept when I update?","acceptedAnswer":{"@type":"Answer","text":"Install the new version over the old one, without uninstalling first, so your saved game stays in place."}}]}]</script>
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"VideoGame","name":"Everyday in Lifex","alternateName":["Everyday in Lifex","Lifex City"],"description":"A free 3D open-world life simulation set in Lifex, with jobs, businesses, banking, family, housing and city life.","url":"https://eph-app-download.onrender.com/","image":"https://eph-app-download.onrender.com/assets/og-image.png","genre":["Simulation","Open world","Life simulation"],"gamePlatform":["Android","Windows"],"applicationCategory":"GameApplication","operatingSystem":"Android, Windows","inLanguage":"en","author":{"@type":"Organization","name":"Clinton Tech"},"offers":{"@type":"Offer","price":"0","priceCurrency":"NGN","availability":"https://schema.org/InStock","url":"https://eph-app-download.onrender.com/#download"},"sameAs":["https://everyday-ph.onrender.com/"]},{"@context":"https://schema.org","@type":"WebSite","name":"Everyday in Lifex Downloads","url":"https://eph-app-download.onrender.com/","inLanguage":"en"},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is Everyday in Lifex really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can download, install and play Everyday in Lifex for free on Android and Windows."}},{"@type":"Question","name":"Why does my phone warn me about the APK?","acceptedAnswer":{"@type":"Answer","text":"Android shows a warning for any app that is not from the Play Store. The file is the official build of the game."}},{"@type":"Question","name":"What is the difference between the Windows Installer and Portable?","acceptedAnswer":{"@type":"Answer","text":"The installer adds the game to your Start menu and can be uninstalled normally. The portable file runs on its own from any folder, with nothing to install."}},{"@type":"Question","name":"What is the Debug APK?","acceptedAnswer":{"@type":"Answer","text":"A larger build meant for testing. Most people should use the normal APK."}},{"@type":"Question","name":"Will my progress be kept when I update?","acceptedAnswer":{"@type":"Answer","text":"Install the new version over the old one, without uninstalling first, so your saved game stays in place."}}]}]</script>
 <style>
 @font-face{font-family:"Archivo";font-style:normal;font-display:swap;font-weight:100 900;font-stretch:62% 125%;src:url(assets/archivo-latin-wdth.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-display:swap;font-weight:100 900;src:url(assets/inter-latin-wght.woff2) format("woff2")}
@@ -353,7 +352,7 @@ footer a:hover{color:var(--ink)}
     <div class="reveal">
       <div class="eyebrow">Downloads</div>
       <h2>Download Everyday in Lifex for Android and Windows</h2>
-      <p class="sub">Files come straight from the official GitHub release, always the newest build.</p>
+      <p class="sub">Always the newest build.</p>
     </div>
 
     <div class="cards">
@@ -386,9 +385,8 @@ footer a:hover{color:var(--ink)}
 
     <div class="cta reveal" style="justify-content:center;margin-top:28px">
       <a class="btn ghost" href="https://everyday-ph.onrender.com/" target="_blank" rel="noopener"><svg class="i"><use href="#i-play"/></svg>Play in browser instead</a>
-      <a class="btn ghost" id="allReleases" href="https://github.com/clinton10-cyber/Everyday-game/releases" target="_blank" rel="noopener"><svg class="i"><use href="#i-git"/></svg>All releases</a>
     </div>
-    <p id="apiErr" class="sub" style="text-align:center;margin:18px auto 0" hidden>Could not load the latest build automatically. Use <b>All releases</b> above to download.</p>
+    <p id="apiErr" class="sub" style="text-align:center;margin:18px auto 0" hidden>Could not load the latest build right now. Refresh the page and try again.</p>
   </section>
 
   <section>
@@ -412,7 +410,7 @@ footer a:hover{color:var(--ink)}
       <div class="eyebrow">About the game</div>
       <h2 id="about-h">What is Everyday in Lifex?</h2>
       <p class="sub">Everyday in Lifex is a free 3D life simulation set in Lifex. You start with nothing and build a life across a living open-world city: find work, climb a career, open a business, manage your bank account, buy or rent a home, date, marry and raise a family, and deal with the police and the courts when things go wrong.</p>
-      <p class="sub" style="margin-top:14px">It runs on Android phones and Windows PCs, and there is a browser version too. Every download on this page comes straight from the official GitHub releases, so you always get the newest build.</p>
+      <p class="sub" style="margin-top:14px">It runs on Android phones and Windows PCs, and there is a browser version too. Every download on this page is the newest build.</p>
     </div>
   </section>
 
@@ -450,7 +448,7 @@ footer a:hover{color:var(--ink)}
     </div>
     <div class="reveal">
       <details><summary>Is Everyday in Lifex really free?</summary><p>Yes. Download, install and play for free.</p></details>
-      <details><summary>Why does my phone warn me about the APK?</summary><p>Android shows a warning for any app installed outside the Play Store. The file is built automatically on GitHub from the game's source code, and you can compare it with the release page.</p></details>
+      <details><summary>Why does my phone warn me about the APK?</summary><p>Android shows a warning for any app that is not from the Play Store. The file is the official build of the game.</p></details>
       <details><summary>Which Windows version should I download?</summary><p>You do not have to guess. This page checks your Windows version and your PC and picks one for you. <b>Standard</b> is for normal Windows 10 / 11 PCs. <b>Lite</b> is for low-end PCs (about 2–4 GB of RAM, 2 CPU cores, or old graphics) and starts on lighter graphics. <b>Windows 7 / 8 / 8.1</b> is for older Windows. If you are unsure whether your PC is 32-bit or 64-bit, choose the 32-bit one: it runs on both.</p></details>
       <details><summary>What is the difference between the Windows Installer and Portable?</summary><p>The installer adds the game to your Start menu and can be uninstalled normally. The portable file runs on its own from any folder, with nothing to install.</p></details>
       <details><summary>What is the Debug APK?</summary><p>A larger build meant for testing. Most people should use the normal APK.</p></details>
@@ -458,14 +456,13 @@ footer a:hover{color:var(--ink)}
     </div>
   </section>
 </div>
-<noscript><p class="sub" style="text-align:center;padding:20px">JavaScript is off. Get the files from the <a href="https://github.com/clinton10-cyber/Everyday-game/releases" style="text-decoration:underline">official releases page</a>.</p></noscript>
+<noscript><p class="sub" style="text-align:center;padding:20px">JavaScript is off. Turn it on to download the game.</p></noscript>
 </main>
 
 <footer>
   <div class="wrap">
     <div class="brand" style="font-size:15px"><img src="assets/logo-icon.svg?v=237" alt="" style="width:28px;height:28px"/>Everyday in Lifex</div>
-    <div>Built by <a href="https://github.com/clinton10-cyber" target="_blank" rel="noopener"><b>Clinton Tech</b></a></div>
-    <div><a href="https://github.com/clinton10-cyber/Everyday-game" target="_blank" rel="noopener">Source on GitHub</a></div>
+    <div>Built by <b>Clinton Tech</b></div>
   </div>
 </footer>
 
@@ -476,7 +473,6 @@ footer a:hover{color:var(--ink)}
 </div>
 <script>
 (function(){
-  var OWNER="clinton10-cyber", REPO="Everyday-game";
   var $=function(id){return document.getElementById(id)};
   function mb(n){return (n/1048576).toFixed(1)+" MB"}
   function setBtn(btn,nameEl,asset){
@@ -633,7 +629,7 @@ footer a:hover{color:var(--ink)}
     more.hidden=false;
     if(!rec||fell||!pc.win) more.open=true;
   }
-  fetch("https://api.github.com/repos/"+OWNER+"/"+REPO+"/releases?per_page=100",{headers:{Accept:"application/vnd.github+json"}})
+  fetch("/api/releases")
   .then(function(r){if(!r.ok)throw 0;return r.json()})
   .then(function(rels){
     var apk=find(rels,/\.apk$/i,/debug/i), dbg=find(rels,/debug\.apk$/i),
